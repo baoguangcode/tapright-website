@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "dataVersion": 8,
- "publishedAt": "2026-11-28T14:50:06Z",
- "checksum": "sha256:6517ba636230e48c96513b3eb96f304a9d15dffb884b0c70380acba8021449b4",
+ "dataVersion": 9,
+ "publishedAt": "2026-12-03T00:04:53Z",
+ "checksum": "sha256:acb30c9f1d5caf23796b82e6d6710d22fc27bc178d578643ce670be47d31fd47",
  "data": {
   "pointPrograms": {
    "membershipRewards": {
@@ -10693,7 +10693,10 @@
        "amount": 61000,
        "period": "year",
        "basis": "total",
-       "text": "Counts toward the $61,000 a year limit on accelerated rates; after that, 1.5%. Resets on your account anniversary."
+       "text": "Counts toward the $61,000 a year limit on accelerated rates; after that, 1.5%. Resets on your account anniversary.",
+       "then": {
+        "percent": 1.5
+       }
       },
       "note": "Not when paid in a store · Discounted Rogers Preferred Program plans don't earn the 5%",
       "effectiveFrom": "2026-11-18",
@@ -10708,7 +10711,10 @@
        "amount": 26000,
        "period": "year",
        "basis": "total",
-       "text": "Counts toward the $26,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary."
+       "text": "Counts toward the $26,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary.",
+       "then": {
+        "percent": 1
+       }
       },
       "note": "Not when paid in a store · Discounted Rogers Preferred Program plans don't earn the 5%",
       "effectiveFrom": "2026-11-18",
@@ -10723,7 +10729,10 @@
        "amount": 16000,
        "period": "year",
        "basis": "total",
-       "text": "Counts toward the $16,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary."
+       "text": "Counts toward the $16,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary.",
+       "then": {
+        "percent": 1
+       }
       },
       "note": "Not when paid in a store · Discounted Rogers Preferred Program plans don't earn the 5%",
       "effectiveFrom": "2026-11-18",
@@ -10753,7 +10762,10 @@
        "amount": 61000,
        "period": "year",
        "basis": "total",
-       "text": "Counts toward the $61,000 a year limit on accelerated rates; after that, 1.5%. Resets on your account anniversary."
+       "text": "Counts toward the $61,000 a year limit on accelerated rates; after that, 1.5%. Resets on your account anniversary.",
+       "then": {
+        "percent": 1.5
+       }
       },
       "note": "Online purchases from rogers.com and fido.ca",
       "effectiveFrom": "2026-11-18",
@@ -10768,7 +10780,10 @@
        "amount": 26000,
        "period": "year",
        "basis": "total",
-       "text": "Counts toward the $26,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary."
+       "text": "Counts toward the $26,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary.",
+       "then": {
+        "percent": 1
+       }
       },
       "note": "Online purchases from rogers.com and fido.ca",
       "effectiveFrom": "2026-11-18",
@@ -10783,7 +10798,10 @@
        "amount": 16000,
        "period": "year",
        "basis": "total",
-       "text": "Counts toward the $16,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary."
+       "text": "Counts toward the $16,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary.",
+       "then": {
+        "percent": 1
+       }
       },
       "note": "Online purchases from rogers.com and fido.ca",
       "effectiveFrom": "2026-11-18",
@@ -11010,7 +11028,10 @@
        "amount": 61000,
        "period": "year",
        "basis": "total",
-       "text": "Counts toward the $61,000 a year limit on accelerated rates; after that, 1.5%. Resets on your account anniversary."
+       "text": "Counts toward the $61,000 a year limit on accelerated rates; after that, 1.5%. Resets on your account anniversary.",
+       "then": {
+        "percent": 1.5
+       }
       },
       "note": "Direct subscriptions only",
       "effectiveFrom": "2026-11-18",
@@ -11025,7 +11046,10 @@
        "amount": 26000,
        "period": "year",
        "basis": "total",
-       "text": "Counts toward the $26,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary."
+       "text": "Counts toward the $26,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary.",
+       "then": {
+        "percent": 1
+       }
       },
       "note": "Direct subscriptions only",
       "effectiveFrom": "2026-11-18",
@@ -11040,7 +11064,10 @@
        "amount": 16000,
        "period": "year",
        "basis": "total",
-       "text": "Counts toward the $16,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary."
+       "text": "Counts toward the $16,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary.",
+       "then": {
+        "percent": 1
+       }
       },
       "note": "Direct subscriptions only",
       "effectiveFrom": "2026-11-18",
@@ -11070,7 +11097,10 @@
        "amount": 61000,
        "period": "year",
        "basis": "total",
-       "text": "Counts toward the $61,000 a year limit on accelerated rates; after that, 1.5%. Resets on your account anniversary."
+       "text": "Counts toward the $61,000 a year limit on accelerated rates; after that, 1.5%. Resets on your account anniversary.",
+       "then": {
+        "percent": 1.5
+       }
       },
       "note": "Purchases from TSC",
       "effectiveFrom": "2026-11-18",
@@ -11085,7 +11115,10 @@
        "amount": 26000,
        "period": "year",
        "basis": "total",
-       "text": "Counts toward the $26,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary."
+       "text": "Counts toward the $26,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary.",
+       "then": {
+        "percent": 1
+       }
       },
       "note": "Purchases from TSC",
       "effectiveFrom": "2026-11-18",
@@ -11100,7 +11133,10 @@
        "amount": 16000,
        "period": "year",
        "basis": "total",
-       "text": "Counts toward the $16,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary."
+       "text": "Counts toward the $16,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary.",
+       "then": {
+        "percent": 1
+       }
       },
       "note": "Purchases from TSC",
       "effectiveFrom": "2026-11-18",
@@ -11130,7 +11166,10 @@
        "amount": 61000,
        "period": "year",
        "basis": "total",
-       "text": "Counts toward the $61,000 a year limit on accelerated rates; after that, 1.5%. Resets on your account anniversary."
+       "text": "Counts toward the $61,000 a year limit on accelerated rates; after that, 1.5%. Resets on your account anniversary.",
+       "then": {
+        "percent": 1.5
+       }
       },
       "note": "Jays Shop at Rogers Centre only · Blue Jays tickets don't earn the 5%",
       "effectiveFrom": "2026-11-18",
@@ -11145,7 +11184,10 @@
        "amount": 26000,
        "period": "year",
        "basis": "total",
-       "text": "Counts toward the $26,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary."
+       "text": "Counts toward the $26,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary.",
+       "then": {
+        "percent": 1
+       }
       },
       "note": "Jays Shop at Rogers Centre only · Blue Jays tickets don't earn the 5%",
       "effectiveFrom": "2026-11-18",
@@ -11160,7 +11202,10 @@
        "amount": 16000,
        "period": "year",
        "basis": "total",
-       "text": "Counts toward the $16,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary."
+       "text": "Counts toward the $16,000 a year limit on accelerated rates; after that, 1%. Resets on your account anniversary.",
+       "then": {
+        "percent": 1
+       }
       },
       "note": "Jays Shop at Rogers Centre only · Blue Jays tickets don't earn the 5%",
       "effectiveFrom": "2026-11-18",

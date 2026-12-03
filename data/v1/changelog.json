@@ -1,6 +1,35 @@
 {
  "entries": [
   {
+   "dataVersion": 9,
+   "publishedAt": "2026-12-03T00:04:53Z",
+   "description": "Rogers: rate after the yearly limit",
+   "kind": "update",
+   "checksum": "sha256:acb30c9f1d5caf23796b82e6d6710d22fc27bc178d578643ce670be47d31fd47",
+   "changes": [
+    "Rogers Red World Elite Mastercard · Rogers, Fido, Shaw & Comwave bills: cap $61000/year to $61000/year",
+    "Rogers Red World Mastercard · Rogers, Fido, Shaw & Comwave bills: cap $26000/year to $26000/year",
+    "Rogers Red Mastercard · Rogers, Fido, Shaw & Comwave bills: cap $16000/year to $16000/year",
+    "Rogers Red World Elite Mastercard · Rogers & Fido online: cap $61000/year to $61000/year",
+    "Rogers Red World Mastercard · Rogers & Fido online: cap $26000/year to $26000/year",
+    "Rogers Red Mastercard · Rogers & Fido online: cap $16000/year to $16000/year",
+    "Rogers Red World Elite Mastercard · Sportsnet+, Citytv+ & Discovery+: cap $61000/year to $61000/year",
+    "Rogers Red World Mastercard · Sportsnet+, Citytv+ & Discovery+: cap $26000/year to $26000/year",
+    "Rogers Red Mastercard · Sportsnet+, Citytv+ & Discovery+: cap $16000/year to $16000/year",
+    "Rogers Red World Elite Mastercard · TSC (The Shopping Channel): cap $61000/year to $61000/year",
+    "Rogers Red World Mastercard · TSC (The Shopping Channel): cap $26000/year to $26000/year",
+    "Rogers Red Mastercard · TSC (The Shopping Channel): cap $16000/year to $16000/year",
+    "Rogers Red World Elite Mastercard · Jays Shop at Rogers Centre: cap $61000/year to $61000/year",
+    "Rogers Red World Mastercard · Jays Shop at Rogers Centre: cap $26000/year to $26000/year",
+    "Rogers Red Mastercard · Jays Shop at Rogers Centre: cap $16000/year to $16000/year"
+   ],
+   "cardsChanged": [
+    "rogersRedMC",
+    "rogersRedWorldMC",
+    "rogersWEMC"
+   ]
+  },
+  {
    "dataVersion": 8,
    "publishedAt": "2026-11-28T14:50:06Z",
    "description": "First live data for 1.1",
