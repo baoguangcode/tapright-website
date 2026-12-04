@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "dataVersion": 10,
- "publishedAt": "2026-12-04T03:12:43Z",
- "checksum": "sha256:647f905aefa7443351bd992d6fa33ff8aaa8b6cb09cead03b535cfbb2e1ff0c3",
+ "dataVersion": 11,
+ "publishedAt": "2026-12-04T03:24:23Z",
+ "checksum": "sha256:ff3efc471b0cab60294ce5aab04f8dfc5decb75102d7cee90891f6a3adbc2eef",
  "data": {
   "pointPrograms": {
    "membershipRewards": {
@@ -837,7 +837,7 @@
     "fee": "$9.99/month",
     "rateNote": "Additional cards have no annual fee. Quebec: $119 a year.",
     "lastChecked": "2026-10-21",
-    "sourceUrl": "https://www.americanexpress.com/en-ca/credit-cards/simply-cash-preferred-card/"
+    "sourceUrl": "https://www.americanexpress.com/en-ca/credit-cards/simply-cash-preferred/"
    },
    "amexSimplyCash": {
     "name": "Amex SimplyCash",
@@ -857,7 +857,7 @@
     "fee": "$0",
     "rateNote": "Additional cards have no annual fee.",
     "lastChecked": "2026-10-22",
-    "sourceUrl": "https://www.americanexpress.com/en-ca/credit-cards/simply-cash-card/"
+    "sourceUrl": "https://www.americanexpress.com/en-ca/credit-cards/simply-cash/"
    },
    "amexPlatinum": {
     "name": "Amex Platinum",
@@ -1767,14 +1767,14 @@
     ],
     "fee": "$599/yr",
     "lastChecked": "2026-10-22",
-    "sourceUrl": "https://www.bmo.com/en-ca/main/personal/credit-cards/bmo-eclipse-visa-infinite-privilege/",
+    "lastChanged": "2026-11-02",
     "changes": [
      {
       "date": "2026-11-02",
       "text": "No foreign transaction fee; drugstores no longer earn 5x"
      }
     ],
-    "lastChanged": "2026-11-02"
+    "sourceUrl": "https://www.bmo.com/en-ca/main/personal/credit-cards/bmo-eclipse-visa-infinite-privilege/"
    },
    "bmoEclipseRise": {
     "name": "BMO eclipse rise Visa",
@@ -3005,7 +3005,8 @@
       "cap": {
        "amount": 30000,
        "period": "year",
-       "text": "Up to $30,000 a year of grocery purchases ($1,200 cash back); then 2%. Resets on your Cardmembership anniversary."
+       "combined": true,
+       "text": "Up to $30,000 a year combined on gas and groceries ($1,200 cash back); then 2%. Resets on your Cardmembership anniversary."
       },
       "note": "Stand-alone stores in Canada"
      },
@@ -3017,7 +3018,8 @@
       "cap": {
        "amount": 15000,
        "period": "year",
-       "text": "Up to $15,000 a year of grocery purchases ($300 cash back); then 1.25%. Resets on your Cardmembership anniversary."
+       "combined": true,
+       "text": "Up to $15,000 a year combined on gas and groceries ($300 cash back); then 1.25%. Resets on your Cardmembership anniversary."
       },
       "note": "Stand-alone stores in Canada"
      },
@@ -3710,7 +3712,8 @@
       "cap": {
        "amount": 30000,
        "period": "year",
-       "text": "Up to $30,000 a year of grocery purchases ($1,200 cash back); then 2%. Resets on your Cardmembership anniversary."
+       "combined": true,
+       "text": "Up to $30,000 a year combined on gas and groceries ($1,200 cash back); then 2%. Resets on your Cardmembership anniversary."
       },
       "note": "Stand-alone stores in Canada"
      },
@@ -3722,7 +3725,8 @@
       "cap": {
        "amount": 15000,
        "period": "year",
-       "text": "Up to $15,000 a year of grocery purchases ($300 cash back); then 1.25%. Resets on your Cardmembership anniversary."
+       "combined": true,
+       "text": "Up to $15,000 a year combined on gas and groceries ($300 cash back); then 1.25%. Resets on your Cardmembership anniversary."
       },
       "note": "Stand-alone stores in Canada"
      },
@@ -4551,7 +4555,8 @@
       "cap": {
        "amount": 30000,
        "period": "year",
-       "text": "Up to $30,000 a year of grocery purchases ($1,200 cash back); then 2%. Resets on your Cardmembership anniversary."
+       "combined": true,
+       "text": "Up to $30,000 a year combined on gas and groceries ($1,200 cash back); then 2%. Resets on your Cardmembership anniversary."
       },
       "note": "Stand-alone stores in Canada"
      },
@@ -4563,7 +4568,8 @@
       "cap": {
        "amount": 15000,
        "period": "year",
-       "text": "Up to $15,000 a year of grocery purchases ($300 cash back); then 1.25%. Resets on your Cardmembership anniversary."
+       "combined": true,
+       "text": "Up to $15,000 a year combined on gas and groceries ($300 cash back); then 1.25%. Resets on your Cardmembership anniversary."
       },
       "note": "Stand-alone stores in Canada"
      },
@@ -5931,12 +5937,24 @@
       "earn": {
        "percent": 4
       },
+      "cap": {
+       "amount": 30000,
+       "period": "year",
+       "combined": true,
+       "text": "Up to $30,000 a year combined on gas and groceries ($1,200 cash back); then 2%. Resets on your Cardmembership anniversary."
+      },
       "note": "Stand-alone stores in Canada"
      },
      {
       "card": "amexSimplyCash",
       "earn": {
        "percent": 2
+      },
+      "cap": {
+       "amount": 15000,
+       "period": "year",
+       "combined": true,
+       "text": "Up to $15,000 a year combined on gas and groceries ($300 cash back); then 1.25%. Resets on your Cardmembership anniversary."
       },
       "note": "Stand-alone stores in Canada"
      },
@@ -6500,12 +6518,24 @@
       "earn": {
        "percent": 4
       },
+      "cap": {
+       "amount": 30000,
+       "period": "year",
+       "combined": true,
+       "text": "Up to $30,000 a year combined on gas and groceries ($1,200 cash back); then 2%. Resets on your Cardmembership anniversary."
+      },
       "note": "Stand-alone stores in Canada"
      },
      {
       "card": "amexSimplyCash",
       "earn": {
        "percent": 2
+      },
+      "cap": {
+       "amount": 15000,
+       "period": "year",
+       "combined": true,
+       "text": "Up to $15,000 a year combined on gas and groceries ($300 cash back); then 1.25%. Resets on your Cardmembership anniversary."
       },
       "note": "Stand-alone stores in Canada"
      },
@@ -7086,12 +7116,24 @@
       "earn": {
        "percent": 4
       },
+      "cap": {
+       "amount": 30000,
+       "period": "year",
+       "combined": true,
+       "text": "Up to $30,000 a year combined on gas and groceries ($1,200 cash back); then 2%. Resets on your Cardmembership anniversary."
+      },
       "note": "Stand-alone stores in Canada"
      },
      {
       "card": "amexSimplyCash",
       "earn": {
        "percent": 2
+      },
+      "cap": {
+       "amount": 15000,
+       "period": "year",
+       "combined": true,
+       "text": "Up to $15,000 a year combined on gas and groceries ($300 cash back); then 1.25%. Resets on your Cardmembership anniversary."
       },
       "note": "Stand-alone stores in Canada"
      },

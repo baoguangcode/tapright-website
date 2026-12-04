@@ -1,6 +1,33 @@
 {
  "entries": [
   {
+   "dataVersion": 11,
+   "publishedAt": "2026-12-04T03:24:23Z",
+   "description": "Amex SimplyCash: gas and groceries share one limit",
+   "kind": "update",
+   "checksum": "sha256:ff3efc471b0cab60294ce5aab04f8dfc5decb75102d7cee90891f6a3adbc2eef",
+   "changes": [
+    "Amex SimplyCash Preferred: sourceUrl \"https://www.americanexpress.com/en-ca/credit-cards/simply-cash-prefe… to \"https://www.americanexpress.com/en-ca/credit-cards/simply-cash-prefe…",
+    "Amex SimplyCash: sourceUrl \"https://www.americanexpress.com/en-ca/credit-cards/simply-cash-card/\" to \"https://www.americanexpress.com/en-ca/credit-cards/simply-cash/\"",
+    "Amex SimplyCash Preferred · Groceries: cap $30000/year to $30000/year",
+    "Amex SimplyCash · Groceries: cap $15000/year to $15000/year",
+    "Amex SimplyCash Preferred · Sobeys-family grocery stores: cap $30000/year to $30000/year",
+    "Amex SimplyCash · Sobeys-family grocery stores: cap $15000/year to $15000/year",
+    "Amex SimplyCash Preferred · Loblaw grocery stores: cap $30000/year to $30000/year",
+    "Amex SimplyCash · Loblaw grocery stores: cap $15000/year to $15000/year",
+    "Amex SimplyCash Preferred · Gas at other stations: cap none to $30000/year",
+    "Amex SimplyCash · Gas at other stations: cap none to $15000/year",
+    "Amex SimplyCash Preferred · Gas at Gas+ / Petro-Canada: cap none to $30000/year",
+    "Amex SimplyCash · Gas at Gas+ / Petro-Canada: cap none to $15000/year",
+    "Amex SimplyCash Preferred · Esso / Mobil gas: cap none to $30000/year",
+    "Amex SimplyCash · Esso / Mobil gas: cap none to $15000/year"
+   ],
+   "cardsChanged": [
+    "amexSimplyCash",
+    "amexSimplyCashPreferred"
+   ]
+  },
+  {
    "dataVersion": 10,
    "publishedAt": "2026-12-04T03:12:43Z",
    "description": "TD limits reset after January statement; BMO eclipse VIP update",
